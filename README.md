@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1185-day-of-the-week](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1185-day-of-the-week) |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1399-count-largest-group](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1399-count-largest-group) |
 | [1406-stone-game-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1406-stone-game-iii) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1901-find-a-peak-element-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
@@ -571,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1447-simplified-fractions) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -665,10 +668,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1447-simplified-fractions) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1447-simplified-fractions) |
 ## Design
 |  |
@@ -719,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -749,4 +755,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0207-course-schedule) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
