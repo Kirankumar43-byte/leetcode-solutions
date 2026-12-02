@@ -1,21 +1,19 @@
 class Solution:
-    def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:
-        parent = list(range(len(s)))
+    def smallestStringWithSwaps(self, s, pairs):
+        n = len(s)
+        p = list(range(n))
         def find(x):
-            while parent[x] != x:
-                parent[x] = parent[parent[x]]
-                x = parent[x]
-            return x
-        for i, j in pairs:
-            ri, rj = find(i), find(j)
-            if ri != rj:
-                parent[max(ri, rj)] = min(ri, rj)
+            if p[x] != x:
+                p[x] = find(p[x])
+            return p[x]
+        for a, b in pairs:
+            p[find(a)] = find(b)
         groups = {}
-        for i in range(len(s)):
+        for i in range(n):
             groups.setdefault(find(i), []).append(i)
-        out = list(s)
-        for members in groups.values():
-            letters = sorted(s[i] for i in members)
-            for i, c in zip(members, letters):
-                out[i] = c
-        return "".join(out)
+        s = list(s)
+        for indices in groups.values():
+            chars = sorted(s[i] for i in indices)
+            for i, c in zip(sorted(indices), chars):
+                s[i] = c
+        return "".join(s)
