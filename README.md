@@ -494,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -510,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
@@ -659,6 +661,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0743-network-delay-time) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1514-path-with-maximum-probability](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
@@ -758,10 +761,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Least Common Multiple
 |  |
 | ------- |
