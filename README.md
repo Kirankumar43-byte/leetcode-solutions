@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0179-largest-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0179-largest-number) |
 | [0224-basic-calculator](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0227-basic-calculator-ii) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0179-largest-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0198-house-robber) |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0322-coin-change) |
@@ -372,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0692-top-k-frequent-words](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 ## Sorting
 |  |
@@ -472,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0052-n-queens-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0077-combinations) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0401-binary-watch](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0401-binary-watch) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -492,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Tree
