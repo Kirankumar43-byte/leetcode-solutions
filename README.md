@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0415-add-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0504-base-7](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0504-base-7) |
+| [0551-student-attendance-record-i](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0692-top-k-frequent-words](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0709-to-lower-case](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0709-to-lower-case) |
