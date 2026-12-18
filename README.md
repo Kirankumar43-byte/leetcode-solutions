@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
@@ -672,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1140-stone-game-ii](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [2256-minimum-average-difference](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Segment Tree
 |  |
 | ------- |
@@ -896,4 +899,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kirankumar43-byte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
